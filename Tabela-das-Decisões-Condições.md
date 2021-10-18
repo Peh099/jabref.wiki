@@ -1,5 +1,6 @@
 # Tabela das Decisões/Condições
-![IdentifcacaoCasos DeTeste](https://ibb.co/bspgM0v)
+
+![](docs/images/IdentifcacaoCasos DeTeste.png)
 
 ![IdentifcacaoDasDecisoes](https://ibb.co/h1WNWxt)
 
