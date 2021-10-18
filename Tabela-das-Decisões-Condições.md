@@ -1,10 +1,11 @@
 # Tabela das Decisões/Condições
 
-![Logo do Markdown](docs/images/IdentifcacaoDasDecisoes.png)
+![IdentifcacaoDasDecisoes](https://i.ibb.co/93T0TmC/Identifcacao-Das-Decisoes.png)
 
-![IdentifcacaoDasDecisoes](https://ibb.co/h1WNWxt)
+![IdentificacaoDasCondicoes](https://i.ibb.co/m4V15mg/Identificacao-Das-Condicoes.png)
 
-![IdentificacaoDasCondicoes](https://ibb.co/BB5d2mF)
+![IdentifcacaoCasosDeTeste](https://i.ibb.co/T4zBxf0/Identifcacao-Casos-De-Teste.png)
+
 
 
 
