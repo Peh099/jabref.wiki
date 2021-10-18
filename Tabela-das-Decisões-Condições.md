@@ -1,6 +1,6 @@
 # Tabela das Decisões/Condições
 
-![](docs/images/IdentifcacaoCasos DeTeste.png)
+![Logo do Markdown](docs/images/IdentifcacaoCasos DeTeste.png)
 
 ![IdentifcacaoDasDecisoes](https://ibb.co/h1WNWxt)
 
